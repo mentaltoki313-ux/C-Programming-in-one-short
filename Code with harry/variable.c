@@ -9,6 +9,7 @@ int main()
     printf("the value of a is %d\n", a);
     printf("the value of c is %f\n", c);
     printf("the value of c is %f\n", a + c);
+    printf("hello");
 
     return 0;
 }
