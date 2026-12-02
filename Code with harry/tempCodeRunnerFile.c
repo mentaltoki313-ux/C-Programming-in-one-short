@@ -1,0 +1,1 @@
+int vippass = 0;
